@@ -1,0 +1,1 @@
+ALTER TABLE "genres" ALTER COLUMN "tmdb_id" SET NOT NULL;
